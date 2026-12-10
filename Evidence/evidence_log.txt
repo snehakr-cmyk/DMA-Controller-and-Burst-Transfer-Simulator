@@ -1,0 +1,30 @@
+
+========================================
+DMA FORENSIC EVIDENCE LOG
+========================================
+
+Date and Time:
+2026-12-09T22:32:57.355979+05:30
+
+Source Address: 1000
+Destination Address: 2000
+
+Transfer Count: 10
+Burst Size: 3
+Number of Bursts: 4
+
+Transfer Verification:
+SUCCESS
+
+Original Evidence SHA-256:
+ad527066fc87f7c7f0191399d9fa35e3db5cf51db56f148b07aed3f8fa900587
+
+Transferred Evidence SHA-256:
+ad527066fc87f7c7f0191399d9fa35e3db5cf51db56f148b07aed3f8fa900587
+
+Evidence Integrity:
+PASS
+
+========================================
+END OF EVIDENCE LOG
+========================================
